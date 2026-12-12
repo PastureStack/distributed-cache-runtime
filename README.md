@@ -9,6 +9,11 @@ Guava `33.7.2-jre` security update for CVE-2026-102554. Guava is not in the core
 runtime JAR. The Maven artifact is `5.7.7`; the cluster protocol remains `5.7.3`.
 Existing Jackson versions are preserved.
 
+For source builds, run `scripts/pasturestack-build-runtime preflight` to verify
+the selected POM versions. The release gate separately checks the org.json
+metadata inside the runtime JAR. Use the published checksums above only for
+the corresponding release.
+
 The released JAR comes from signed source
 `9f364be88cf92b267158005fed1c424221058bf8`, with SHA-256
 `a72ddfd7638527cbccd79d9d3e3611e2979cadd78e615381f230c07a2767b631`.

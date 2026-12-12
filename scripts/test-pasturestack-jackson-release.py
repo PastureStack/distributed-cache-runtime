@@ -16,7 +16,7 @@ import xml.etree.ElementTree as ElementTree
 ROOT = Path(__file__).resolve().parents[1]
 NS = {"m": "http://maven.apache.org/POM/4.0.0"}
 EXPECTED = {
-    "org.json/json": "20260719",
+    "org.json/json": "20260814",
     "com.fasterxml.jackson.core/jackson-core": "2.22.3",
     "com.fasterxml.jackson.core/jackson-databind": "2.22.3",
     "tools.jackson.core/jackson-core": "3.2.3",
